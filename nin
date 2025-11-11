@@ -1,0 +1,8 @@
+#python
+import random
+caracteres = "+-/*!&$#?=@abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+tamano = int(input("Escribe la cantidad de caracteres que va a tener la contraseña"))
+passwort = ""
+for i in range(tamano):
+    passwort += random.choice(caracteres)
+print(passwort)  
